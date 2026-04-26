@@ -1,8 +1,10 @@
-# Business Case Analysis
+# RACHIT JAIN (BITSoM_BA_2511718)
 
-## B1. Problem Formulation
+## Business Case Analysis
 
-### (a) Machine Learning Problem Definition
+### B1. Problem Formulation
+
+#### (a) Machine Learning Problem Definition
 
 The objective is to predict the number of items sold for each store under different promotional strategies. Therefore, the **target variable** is `items_sold`.
 
